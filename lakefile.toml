@@ -1,0 +1,14 @@
+name = "InterpretabilityLogic"
+version = "0.1.0"
+defaultTargets = ["InterpretabilityLogic", "InterpretabilityLogicArchive"]
+
+[[lean_lib]]
+name = "InterpretabilityLogic"
+
+[[lean_lib]]
+name = "InterpretabilityLogicArchive"
+
+[[require]]
+name = "Foundation"
+git = "https://github.com/FormalizedFormalLogic/Foundation"
+rev = "d730cb64be3d653d937b4e050d2d674ec6cf0119"

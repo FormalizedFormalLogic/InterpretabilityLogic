@@ -1,0 +1,6 @@
+/.lake
+
+
+# Claude
+.claude/settings.local.json
+.direct/
